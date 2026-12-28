@@ -1,0 +1,13 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# Unused raw / uncompressed source assets (optimized WebP sprites in assets/sprites/opt/ are tracked)
+assets/venue/
+assets/sprites/*.png
+assets/art/*
+!assets/art/hero_day.jpg
+js/vendor/gsap.min.js
+js/vendor/lenis.min.js
+js/vendor/ScrollTrigger.min.js

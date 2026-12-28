@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bhavya &amp; Revanth · Subhalekha · 9 &amp; 10 March 2027</title>
+<meta name="description" content="With the blessings of our elders, Bhavya and Revanth joyfully invite you to celebrate their wedding on 9 & 10 March 2027.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bhavya &amp; Revanth · Subhalekha · 9 &amp; 10 March 2027">
+<meta property="og:description" content="With the blessings of our elders, Bhavya &amp; Revanth joyfully invite you to their Telugu wedding celebrations · 9 &amp; 10 March 2027.">
+<meta property="og:image" content="assets/art/hero_day.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bhavya &amp; Revanth · Subhalekha">
+<meta name="twitter:description" content="Joyfully inviting you to our wedding celebrations · 9 &amp; 10 March 2027.">
+<meta name="twitter:image" content="assets/art/hero_day.jpg">
+<meta name="theme-color" content="#6b0f1a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23720b22' stroke='%23e6b84c' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' fill='%23fff2c6' font-family='Georgia,serif'%3E%E0%A5%90%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/sprites/opt/villa.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Tiro+Telugu&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Full-screen continuous 3D WebGL world -->
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<!-- Soft vignette & subtle grain -->
+<div id="film" aria-hidden="true"></div>
+
+<!-- Subtle Royal Temple-Gold Viewport Frame (visible after curtains part) -->
+<div id="royalFrame" aria-hidden="true">
+  <span class="rf-corner tl"></span>
+  <span class="rf-corner tr"></span>
+  <span class="rf-corner bl"></span>
+  <span class="rf-corner br"></span>
+</div>
+
+<!-- ============ OPENING INTRO : Kanjeevaram Silk Mandala & Doves ============ -->
+<div id="intro" role="dialog" aria-label="Wedding invitation intro">
+  <div class="silk-half l">
+    <div class="zari-band top"></div>
+    <div class="zari-band bot"></div>
+    <div class="zari-seam"></div>
+  </div>
+  <div class="silk-half r">
+    <div class="zari-band top"></div>
+    <div class="zari-band bot"></div>
+    <div class="zari-seam"></div>
+  </div>
+
+  <div class="intro-stage">
+    <!-- Floating Golden Akshinthalu Shimmer Dust -->
+    <div class="intro-sparkle" id="introSparkle" aria-hidden="true"></div>
+
+    <!-- Hanging V-arch golden bead strands with temple bells, lotus buds & mango leaves -->
+    <div class="intro-hang" id="introHang" aria-hidden="true"></div>
+
+    <!-- Three golden mandalas that orbit 90° and merge into one blooming lotus mandala -->
+    <div class="mandala-orbit" aria-hidden="true">
+      <svg class="m-ring m-left" viewBox="-120 -120 240 240" data-intro-mandala></svg>
+      <svg class="m-ring m-center" viewBox="-120 -120 240 240" data-intro-mandala></svg>
+      <svg class="m-ring m-right" viewBox="-120 -120 240 240" data-intro-mandala></svg>
+    </div>
+
+    <!-- Two graceful white doves fluttering across the mandala -->
+    <svg class="dove d1" viewBox="0 0 120 90" aria-hidden="true">
+      <g fill="#f6efe2" stroke="#d8c8b0" stroke-width="1">
+        <path class="wing-b" d="M58 46 C42 20 18 8 6 18 C22 28 34 40 46 52 Z" opacity=".88"/>
+        <path d="M22 58 C38 46 66 42 92 48 C82 58 64 66 44 64 L16 74 L28 58 Z"/>
+        <circle cx="88" cy="45" r="9"/>
+        <path d="M96 44 L106 47 L96 49 Z" fill="#e0b565" stroke="none"/>
+        <path class="wing-f" d="M62 48 C50 18 32 4 20 10 C32 24 42 38 52 52 Z"/>
+      </g>
+    </svg>
+    <svg class="dove d2" viewBox="0 0 120 90" aria-hidden="true">
+      <g fill="#f6efe2" stroke="#d8c8b0" stroke-width="1">
+        <path class="wing-b" d="M58 46 C42 20 18 8 6 18 C22 28 34 40 46 52 Z" opacity=".88"/>
+        <path d="M22 58 C38 46 66 42 92 48 C82 58 64 66 44 64 L16 74 L28 58 Z"/>
+        <circle cx="88" cy="45" r="9"/>
+        <path d="M96 44 L106 47 L96 49 Z" fill="#e0b565" stroke="none"/>
+        <path class="wing-f" d="M62 48 C50 18 32 4 20 10 C32 24 42 38 52 52 Z"/>
+      </g>
+    </svg>
+
+    <!-- Peeking green mango leaves on left & right edges -->
+    <svg class="peek-leaf pl" viewBox="0 0 140 160" aria-hidden="true">
+      <path d="M-10 80 C30 34 86 24 128 48 C92 78 44 92 -10 80 Z" fill="#4f8e34" stroke="#2d5a1e" stroke-width="1.5"/>
+      <path d="M-10 88 C36 74 88 90 120 124 C78 130 30 116 -10 88 Z" fill="#3b7628" stroke="#244d18" stroke-width="1.5"/>
+      <path d="M0 78 Q64 56 120 49 M0 89 Q58 96 112 120" fill="none" stroke="#a6d67a" stroke-width="1.2" opacity=".7"/>
+    </svg>
+    <svg class="peek-leaf pr" viewBox="0 0 140 160" aria-hidden="true">
+      <path d="M-10 80 C30 34 86 24 128 48 C92 78 44 92 -10 80 Z" fill="#4f8e34" stroke="#2d5a1e" stroke-width="1.5"/>
+      <path d="M-10 88 C36 74 88 90 120 124 C78 130 30 116 -10 88 Z" fill="#3b7628" stroke="#244d18" stroke-width="1.5"/>
+      <path d="M0 78 Q64 56 120 49 M0 89 Q58 96 112 120" fill="none" stroke="#a6d67a" stroke-width="1.2" opacity=".7"/>
+    </svg>
+
+    <!-- Centered Telugu Vivaha Ahvanamu, Couple Reveal & Enter Button (single flex column — zero overlap!) -->
+    <div class="intro-center">
+      <div class="intro-copy">
+        <p class="intro-blessing tel">॥ శ్రీరస్తు · శుభమస్తు · అవిఘ్నమస్తు ॥</p>
+        <h1 class="intro-tel tel">వివాహ ఆహ్వానము</h1>
+        <div class="intro-orn" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+        <p class="intro-names">Bhavya <span>&amp;</span> Revanth</p>
+        <p class="intro-date">9 &amp; 10 March 2027 · Subhalekha</p>
+      </div>
+
+      <button id="enterBtn" type="button" aria-label="Enter the wedding invitation">
+        <span class="ent-ring"><span class="ent-om">ॐ</span></span>
+        <span class="ent-txt">Tap to Unveil the Subhalekha</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FLOATING SECTIONS SYNCED TO 3D CAMERA FLIGHT ============ -->
+<main id="stage" aria-live="polite">
+
+  <!-- 0 : Hero / Names -->
+  <section id="s0" class="sec" data-dot="Welcome">
+    <div class="halo">
+      <p class="tel">॥ శ్రీ గణేశాయ నమః · శుభలేఖ ॥</p>
+      <p class="kicker">With the boundless blessings of our elders &amp; families</p>
+      <h1>Bhavya <span class="amp">&amp;</span> Revanth</h1>
+      <div class="orn-div" aria-hidden="true"><span></span><i>❁</i><span></span></div>
+      <p class="lead">joyfully invite you to their Kalyanam · 9 &amp; 10 March 2027</p>
+    </div>
+  </section>
+
+  <!-- 1 : Countdown -->
+  <section id="s1" class="sec" data-dot="Countdown">
+    <div class="halo">
+      <p class="tel">॥ శుభ ముహూర్తం ॥</p>
+      <h2>Until the Sumuhurtham</h2>
+      <div id="count" role="timer" aria-label="Countdown to Subha Muhurtham">
+        <div><b data-u="d">00</b><span>days</span></div>
+        <div><b data-u="h">00</b><span>hours</span></div>
+        <div><b data-u="m">00</b><span>minutes</span></div>
+        <div><b data-u="s">00</b><span>seconds</span></div>
+      </div>
+      <p class="note">Wednesday, 10 March 2027 · 10:52 PM CST</p>
+      <button class="btn" id="icsBtn" type="button">Save the Auspicious Dates</button>
+    </div>
+  </section>
+
+  <!-- 2 : Families & Couple -->
+  <section id="s2" class="sec" data-dot="Our families">
+    <div class="halo wide">
+      <p class="tel">॥ వధూవరులు · పెళ్ళికూతురు &amp; పెళ్ళికొడుకు ॥</p>
+      <h2>With the Blessings of Our Parents</h2>
+      <div class="families">
+        <div class="fam">
+          <small>Chi. La. Sow.</small>
+          <h3>Bhavya</h3>
+          <p>Daughter of<br><b>Sri Chebrolu Pullaiah</b><br>&amp; <b>Smt. Sita Bhavana</b></p>
+        </div>
+        <div class="fam-sep" aria-hidden="true"><span class="sep-emblem">✦</span><span>&amp;</span><span class="sep-emblem">✦</span></div>
+        <div class="fam">
+          <small>Chi.</small>
+          <h3>Revanth</h3>
+          <p>Son of<br><b>Sri Srinivasu Vattikuti</b><br>&amp; <b>Smt. Chandra Mohini Devi</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 : Event 1 — Haldi -->
+  <section id="s3" class="sec" data-dot="Haldi">
+    <div class="halo">
+      <p class="tel">పసుపు · Event 01</p>
+      <h2>Haldi</h2>
+      <p class="ev-meta">Tuesday, 9 March 2027 &nbsp;·&nbsp; <b>8:00 AM</b></p>
+      <p class="note">Morning turmeric, blessings, and sunshine yellow on the lawn.</p>
+      <a class="btn ghost" href="https://maps.app.goo.gl/GuwTd2s8J4xqadCDA?g_st=ic" target="_blank" rel="noopener">Open Venue in Maps</a>
+    </div>
+  </section>
+
+  <!-- 4 : Event 2 — Pelli Koduku -->
+  <section id="s4" class="sec" data-dot="Pelli Koduku">
+    <div class="halo">
+      <p class="tel">పెళ్ళికొడుకు · Event 02</p>
+      <h2>Pelli Koduku</h2>
+      <p class="ev-meta">Tuesday, 9 March 2027 &nbsp;·&nbsp; <b>9:00 AM</b></p>
+      <p class="note">Mangala snanam and auspicious blessings as Revanth is adorned as the groom.</p>
+      <a class="btn ghost" href="https://maps.app.goo.gl/GuwTd2s8J4xqadCDA?g_st=ic" target="_blank" rel="noopener">Open Venue in Maps</a>
+    </div>
+  </section>
+
+  <!-- 5 : Event 3 — Pelli Kuthuru -->
+  <section id="s5" class="sec" data-dot="Pelli Kuthuru">
+    <div class="halo">
+      <p class="tel">పెళ్ళికూతురు · Event 03</p>
+      <h2>Pelli Kuthuru</h2>
+      <p class="ev-meta">Tuesday, 9 March 2027 &nbsp;·&nbsp; <b>10:00 AM</b></p>
+      <p class="note">Traditional blessings and joy as Bhavya is adorned as the bride.</p>
+      <a class="btn ghost" href="https://maps.app.goo.gl/GuwTd2s8J4xqadCDA?g_st=ic" target="_blank" rel="noopener">Open Venue in Maps</a>
+    </div>
+  </section>
+
+  <!-- 6 : Event 4 — Mehendi -->
+  <section id="s6" class="sec" data-dot="Mehendi">
+    <div class="halo">
+      <p class="tel">గోరింటాకు · Event 04</p>
+      <h2>Mehendi</h2>
+      <p class="ev-meta">Tuesday, 9 March 2027 &nbsp;·&nbsp; <b>6:00 PM</b></p>
+      <p class="note">Henna, laughter, and music as the golden sunset glows over the rose garden.</p>
+      <a class="btn ghost" href="https://maps.app.goo.gl/GuwTd2s8J4xqadCDA?g_st=ic" target="_blank" rel="noopener">Open Venue in Maps</a>
+    </div>
+  </section>
+
+  <!-- 7 : Event 5 — Cocktail -->
+  <section id="s7" class="sec dark" data-dot="Cocktail">
+    <div class="halo">
+      <p class="tel">సంబరం · Event 05</p>
+      <h2>Cocktail</h2>
+      <p class="ev-meta">Tuesday, 9 March 2027 &nbsp;·&nbsp; <b>8:00 PM</b></p>
+      <p class="note">Warm toasts, fairy lights, and dancing under the glowing timber pavilion.</p>
+      <a class="btn" href="https://maps.app.goo.gl/GuwTd2s8J4xqadCDA?g_st=ic" target="_blank" rel="noopener">Open Venue in Maps</a>
+    </div>
+  </section>
+
+  <!-- 8 : Day 2 Events — Wedding & Dinner (March 10, 2027) -->
+  <section id="s8" class="sec dark" data-dot="Wedding">
+    <div class="halo wide wed-bar">
+      <div class="wed-head">
+        <p class="tel">॥ శుభ కళ్యాణం &amp; విందు ॥</p>
+        <h2>Wednesday, 10 March</h2>
+        <p class="note">Jeelakarra-Bellam · Mangalya Dharana · Talambralu</p>
+      </div>
+      <div class="plan">
+        <div class="row"><span><b>Wedding Dinner</b> <em>· Grand Telugu feast</em></span><time>7:00 PM onwards</time></div>
+        <div class="row"><span><b>Subha Muhurtham</b> <em>· Kalyanam under the stars</em></span><time>10:52 PM</time></div>
+      </div>
+      <div class="wed-cta">
+        <a class="btn gold" href="https://maps.app.goo.gl/vZRioXQXdYdwp87L9?g_st=ic" target="_blank" rel="noopener">Venue Map</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 : Aerial Estate Map with 3D-projected pins -->
+  <section id="s9" class="sec dark map-sec" data-dot="Map">
+    <div class="map-top">
+      <p class="tel">వేదిక వివరాలు</p>
+      <h2>Find your way</h2>
+    </div>
+    <div id="pins" aria-label="Landmarks on the estate">
+      <button type="button" data-pin="0" style="--pd:0.05s">Rosa Villa</button>
+      <button type="button" data-pin="1" style="--pd:0.14s">Haldi · 8 AM</button>
+      <button type="button" data-pin="2" style="--pd:0.23s">Pelli Koduku · 9 AM</button>
+      <button type="button" data-pin="3" style="--pd:0.32s">Pelli Kuthuru · 10 AM</button>
+      <button type="button" data-pin="4" style="--pd:0.41s">Mehendi · 6 PM</button>
+      <button type="button" data-pin="5" style="--pd:0.50s">Cocktail · 8 PM</button>
+      <button type="button" data-pin="6" style="--pd:0.59s">Kalyana Mandapam</button>
+    </div>
+    <div class="map-actions">
+      <a class="btn" href="https://maps.app.goo.gl/GuwTd2s8J4xqadCDA?g_st=ic" target="_blank" rel="noopener">Pre-Wedding Venue Map</a>
+      <a class="btn gold" href="https://maps.app.goo.gl/vZRioXQXdYdwp87L9?g_st=ic" target="_blank" rel="noopener">Wedding Venue Map</a>
+    </div>
+  </section>
+
+  <!-- 10 : Goodnight / Closing -->
+  <section id="s10" class="sec dark" data-dot="Goodnight">
+    <div class="halo">
+      <p class="tel">॥ శుభం · మంగళం భవతు ॥</p>
+      <h2>Subhamasthu</h2>
+      <div class="orn-div" aria-hidden="true"><span></span><i>❁</i><span></span></div>
+      <p class="lead">May joy and grace light your path. We’ll keep the brass diyas glowing for you in March.</p>
+      <p class="sign">With eternal love, Bhavya &amp; Revanth</p>
+      <button class="btn gold" id="again" type="button">Watch the Subhalekha Again</button>
+    </div>
+    <footer class="credit">Crafted with love by Sumya Web Studio</footer>
+  </section>
+
+</main>
+
+<!-- Persistent right-edge vertical dot navigation, bottom scroll prompt & wedding music -->
+<nav id="dots" aria-label="Places in our celebration"></nav>
+<div id="hint" aria-hidden="true">Scroll or swipe to fly on</div>
+<audio id="bgMusic" src="assets/audio/wedding-music.mp3" loop preload="auto"></audio>
+<button id="musicToggle" type="button" aria-label="Mute or play wedding music" aria-pressed="true" title="Toggle wedding music">🔊</button>
+
+<script src="js/vendor/three.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
