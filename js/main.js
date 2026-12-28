@@ -1630,7 +1630,7 @@
   window.addEventListener('wheel', (e) => {
     if (!opened || insideScrollableCard(e)) return;
     e.preventDefault();
-    stepScroll(e.deltaY, 54, 720);
+    stepScroll(e.deltaY, 72, 1150);
   }, { passive: false });
 
   let touchY = null, touchMoved = 0;
@@ -1644,8 +1644,8 @@
     const y = e.touches[0].clientY;
     touchMoved += touchY - y;
     touchY = y;
-    if (Math.abs(touchMoved) >= 36) {
-      stepScroll(touchMoved, 34, 650);
+    if (Math.abs(touchMoved) >= 50) {
+      stepScroll(touchMoved, 48, 1050);
       touchMoved = 0;
     }
   }, { passive: true });
@@ -1890,8 +1890,8 @@
     lastT = now;
     const elapsed = clock.getElapsedTime();
 
-    // Frame-rate-independent exponential smoothing (identical buttery glide on 60Hz, 90Hz & 120Hz screens!)
-    const lerpSpeed = reduced ? 10.0 : 2.35;
+    // Frame-rate-independent exponential smoothing (slow, cinematic royal glide on 60Hz, 90Hz & 120Hz screens!)
+    const lerpSpeed = reduced ? 10.0 : 1.35;
     curT += (targetT - curT) * (1 - Math.exp(-lerpSpeed * dt));
     const u = Math.max(0, Math.min(1, curT / (TOTAL_STOPS - 1)));
 

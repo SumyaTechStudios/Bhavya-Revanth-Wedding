@@ -48,31 +48,28 @@ body.opened #royalFrame{opacity:1}
     radial-gradient(120% 95% at 50% 45%,#8f1624 0%,#630b16 52%,#3d050c 100%);
   transition:transform 1.55s cubic-bezier(.65,0,.25,1), opacity .75s ease 1.15s;
   will-change:transform}
-.silk-half.l{left:0;border-right:2px solid rgba(242,202,106,.55)}
-.silk-half.r{right:0;border-left:2px solid rgba(242,202,106,.55)}
+.silk-half.l{left:0;border-right:1px solid rgba(242,202,106,.22)}
+.silk-half.r{right:0;border-left:1px solid rgba(242,202,106,.22)}
 #intro.open .silk-half.l{transform:translateX(-102%);opacity:0}
 #intro.open .silk-half.r{transform:translateX(102%);opacity:0}
 
-/* Woven Kanjeevaram Zari Temple-Spire Borders (Top, Bottom & Center Seam) */
-.zari-band{position:absolute;left:0;right:0;height:36px;pointer-events:none;
+/* Woven Kanjeevaram Zari Temple-Spire Borders (Top & Bottom only — center stays pure uncluttered velvet!) */
+.zari-band{position:absolute;left:0;right:0;height:32px;pointer-events:none;
   background:
-    linear-gradient(180deg,rgba(255,232,162,.28),rgba(201,146,40,.42) 50%,rgba(255,232,162,.28)),
-    repeating-linear-gradient(90deg,rgba(255,235,170,.36) 0 3px,transparent 3px 9px);
-  border-top:1.5px solid rgba(246,210,122,.72);
-  border-bottom:1.5px solid rgba(246,210,122,.72);
+    linear-gradient(180deg,rgba(255,232,162,.24),rgba(201,146,40,.38) 50%,rgba(255,232,162,.24)),
+    repeating-linear-gradient(90deg,rgba(255,235,170,.32) 0 3px,transparent 3px 9px);
+  border-top:1.5px solid rgba(246,210,122,.68);
+  border-bottom:1.5px solid rgba(246,210,122,.68);
   box-shadow:inset 0 0 12px rgba(60,4,12,.45)}
-.zari-band.top{top:10px}
-.zari-band.bot{bottom:10px}
-.zari-band::after{content:"";position:absolute;left:0;right:0;height:14px;
-  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'><path d='M0 14 L14 2 L28 14 Z' fill='%23e5b852' fill-opacity='.55' stroke='%23ffe8a8' stroke-width='.8'/><circle cx='14' cy='9' r='1.8' fill='%236b0c1c'/></svg>") repeat-x}
-.zari-band.top::after{bottom:-14px;transform:scaleY(-1)}
-.zari-band.bot::after{top:-14px}
+.zari-band.top{top:8px}
+.zari-band.bot{bottom:8px}
+.zari-band::after{content:"";position:absolute;left:0;right:0;height:12px;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'><path d='M0 12 L14 2 L28 12 Z' fill='%23e5b852' fill-opacity='.52' stroke='%23ffe8a8' stroke-width='.75'/><circle cx='14' cy='8' r='1.6' fill='%236b0c1c'/></svg>") repeat-x}
+.zari-band.top::after{bottom:-12px;transform:scaleY(-1)}
+.zari-band.bot::after{top:-12px}
 
-.zari-seam{position:absolute;top:0;bottom:0;width:16px;pointer-events:none;
-  background:linear-gradient(90deg,transparent,rgba(232,188,88,.28) 45%,rgba(255,232,160,.45) 100%);
-  border-left:1px solid rgba(240,198,104,.35)}
-.silk-half.l .zari-seam{right:0}
-.silk-half.r .zari-seam{left:0;transform:scaleX(-1)}
+/* Subtle hairline silk seam (never cuts across centered text!) */
+.zari-seam{display:none}
 
 .intro-stage{position:absolute;inset:0;z-index:3;display:grid;place-items:center;transition:opacity .65s ease, transform .85s var(--ease)}
 #intro.open .intro-stage{opacity:0;transform:scale(1.06)}
@@ -86,8 +83,8 @@ body.opened #royalFrame{opacity:1}
   80%{opacity:.25;transform:translateY(-36px) scale(.8)}
 }
 
-/* Hanging V-arch golden bead strands with temple bells */
-.intro-hang{position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(98vw,820px);height:38vh;pointer-events:none;overflow:visible}
+/* Hanging V-arch golden bead strands with temple bells — starts cleanly below top zari border! */
+.intro-hang{position:absolute;left:50%;top:42px;transform:translateX(-50%);width:min(96vw,820px);height:32vh;pointer-events:none;overflow:visible}
 .intro-hang svg{width:100%;height:100%;overflow:visible}
 .hang-strand{transform-origin:top center;opacity:0;transform:translateY(-90px);animation:hangDrop 1.2s var(--ease) var(--dl,2s) forwards}
 .hang-sway{transform-box:fill-box;transform-origin:50% 0;animation:hangSway var(--sw,3.6s) ease-in-out var(--dl,2s) infinite}
@@ -152,17 +149,17 @@ body.opened #royalFrame{opacity:1}
 @keyframes leafBreathL{0%,100%{transform:translate(0,-50%) rotate(0deg)}50%{transform:translate(4px,-50%) rotate(3deg)}}
 @keyframes leafBreathR{0%,100%{transform:translate(0,-50%) scaleX(-1) rotate(0deg)}50%{transform:translate(-4px,-50%) scaleX(-1) rotate(3deg)}}
 
-/* Centered Telugu Vivaha Ahvanamu, Purna Kalasham & Royal Medallion Button */
-.intro-center{grid-area:1/1;position:relative;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3.2vh,28px);width:min(92vw,680px);padding:12vh 12px 6vh;text-align:center}
-.intro-copy{pointer-events:none}
-.intro-blessing{font-size:clamp(.78rem,2.4vw,1.06rem);color:#f7da8c;text-shadow:0 2px 12px rgba(24,2,6,.8);opacity:0;transform:translateY(12px);animation:copyIn .9s var(--ease) 4.05s forwards}
-.intro-tel{font-weight:400;font-size:clamp(1.9rem,7.2vw,4.25rem);line-height:1.2;color:#fff8e8;margin:.14em 0 .06em;text-shadow:0 4px 28px rgba(45,4,10,.85), 0 0 24px rgba(243,207,114,.25);opacity:0;transform:scale(.92);animation:telBloom 1.15s var(--ease) 4.3s forwards}
-.intro-orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:.25rem auto .35rem;width:min(68%,280px);opacity:0;animation:copyIn .9s var(--ease) 4.55s forwards}
-.intro-orn span{flex:1;height:1px;background:linear-gradient(90deg,transparent,#f0c862,transparent)}
-.intro-orn i{font-style:normal;color:#ffe59a;font-size:.82rem;text-shadow:0 0 10px rgba(255,220,120,.7)}
-.intro-names{font-family:var(--display);font-weight:700;font-size:clamp(1.42rem,5vw,2.85rem);color:#ffe7a8;letter-spacing:.08em;text-shadow:0 3px 18px rgba(35,4,8,.82);opacity:0;transform:translateY(12px);animation:copyIn .9s var(--ease) 4.7s forwards}
-.intro-names span{font-family:"Playfair Display",serif;font-style:italic;color:#f4be4c;font-weight:600}
-.intro-date{font-family:var(--body);font-weight:600;font-size:clamp(.88rem,2.3vw,1.12rem);letter-spacing:.14em;text-transform:uppercase;color:#fff6e2;margin-top:.32rem;opacity:0;transform:translateY(10px);animation:copyIn .85s var(--ease) 4.95s forwards}
+/* Centered Telugu Vivaha Ahvanamu & Royal Medallion Button */
+.intro-center{grid-area:1/1;position:relative;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(22px,4.2vh,36px);width:min(92vw,680px);padding:8vh 14px 6vh;text-align:center}
+.intro-copy{pointer-events:none;padding:18px 24px;border-radius:24px;background:radial-gradient(closest-side,rgba(62,6,14,.72) 0%,rgba(62,6,14,.32) 68%,transparent 100%)}
+.intro-blessing{font-size:clamp(.88rem,3.2vw,1.1rem);color:#fae096;text-shadow:0 2px 12px rgba(20,2,6,.9);opacity:0;transform:translateY(12px);animation:copyIn .9s var(--ease) 4.05s forwards}
+.intro-tel{font-weight:400;font-size:clamp(2.2rem,9.2vw,4.35rem);line-height:1.18;color:#fff9ec;margin:.18em 0 .1em;text-shadow:0 4px 24px rgba(32,2,8,.92), 0 0 28px rgba(248,212,116,.38);opacity:0;transform:scale(.92);animation:telBloom 1.15s var(--ease) 4.3s forwards}
+.intro-orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:.3rem auto .42rem;width:min(72%,280px);opacity:0;animation:copyIn .9s var(--ease) 4.55s forwards}
+.intro-orn span{flex:1;height:1px;background:linear-gradient(90deg,transparent,#f4ce6a,transparent)}
+.intro-orn i{font-style:normal;color:#ffe9a6;font-size:.86rem;text-shadow:0 0 10px rgba(255,220,120,.8)}
+.intro-names{font-family:var(--display);font-weight:700;font-size:clamp(1.62rem,6.4vw,2.9rem);color:#ffeca8;letter-spacing:.08em;text-shadow:0 3px 18px rgba(24,2,6,.92);opacity:0;transform:translateY(12px);animation:copyIn .9s var(--ease) 4.7s forwards}
+.intro-names span{font-family:"Playfair Display",serif;font-style:italic;color:#f6c24e;font-weight:600}
+.intro-date{font-family:var(--body);font-weight:600;font-size:clamp(.9rem,3.1vw,1.14rem);letter-spacing:.14em;text-transform:uppercase;color:#fff8e8;margin-top:.38rem;text-shadow:0 2px 12px rgba(24,2,6,.9);opacity:0;transform:translateY(10px);animation:copyIn .85s var(--ease) 4.95s forwards}
 @keyframes telBloom{to{opacity:1;transform:scale(1)}}
 @keyframes copyIn{to{opacity:1;transform:none}}
 
@@ -466,7 +463,8 @@ body.opened #musicToggle{opacity:1;pointer-events:auto}
   body{font-size:14px}
   #royalFrame{inset:5px}
   .rf-corner{width:24px;height:24px}
-  .zari-band{height:22px}
+  .zari-band{height:20px}
+  .intro-hang{top:28px;height:24vh}
   .sec{padding:max(10px,env(safe-area-inset-top)) 22px calc(36px + env(safe-area-inset-bottom)) 12px}
   /* GPU-friendly mobile plaques: disable heavy backdrop-filter blur & continuous shadow repaints on mobile */
   .halo,.halo.wide{width:100%;max-width:calc(100vw - 34px);padding:10px 14px 9px;border-radius:12px;backdrop-filter:none;-webkit-backdrop-filter:none;animation:none;contain:layout style}
@@ -474,7 +472,7 @@ body.opened #musicToggle{opacity:1;pointer-events:auto}
   .halo::before{inset:6px}
   .halo::after{width:76px;height:20px;top:-11px}
   #musicToggle{left:10px;bottom:calc(8px + env(safe-area-inset-bottom));width:32px;height:32px;font-size:.82rem;backdrop-filter:none}
-  .tel{font-size:.7rem;line-height:1.15}
+  .sec .tel{font-size:.7rem;line-height:1.15}
   .sec h1{font-size:clamp(1.32rem,6.8vw,1.95rem);margin:.04em 0}
   .sec h2{font-size:clamp(1.06rem,5vw,1.45rem);margin:.04em 0 .06em}
   .orn-div{margin:.1rem auto;width:50%}
@@ -521,10 +519,10 @@ body.opened #musicToggle{opacity:1;pointer-events:auto}
   .credit{bottom:calc(8px + env(safe-area-inset-bottom));font-size:.58rem;letter-spacing:.16em}
 }
 @media (max-width:400px){
-  .intro-hang{height:24vh}
-  .intro-center{padding:12vh 10px 4vh;gap:12px}
-  .intro-tel{font-size:clamp(1.6rem,8.2vw,2.15rem)}
-  .intro-names{font-size:clamp(1.22rem,5.8vw,1.6rem)}
+  .intro-hang{top:26px;height:22vh}
+  .intro-center{padding:6vh 10px 4vh;gap:18px}
+  .intro-tel{font-size:clamp(2.05rem,9.5vw,2.6rem)}
+  .intro-names{font-size:clamp(1.45rem,6.5vw,1.9rem)}
   .peek-leaf{width:46px}
 }
 @media (prefers-reduced-motion:reduce){

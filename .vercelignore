@@ -1,8 +1,7 @@
 # Exclude unused raw & uncompressed source assets from production deployments (~36 MB saved)
 assets/venue/
 assets/sprites/*.png
-assets/art/*
-!assets/art/hero_day.jpg
+assets/art/
 js/vendor/gsap.min.js
 js/vendor/lenis.min.js
 js/vendor/ScrollTrigger.min.js
